@@ -1,2 +1,3 @@
 ## [CEFI Computing Guide Main Page](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Computing-Guide-Main-Page)
+* ### [Getting and Maintaining Your Accounts](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Getting-and-Maintaining-Your-Accounts)
 * ### [Analyzing Model Output](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output)
