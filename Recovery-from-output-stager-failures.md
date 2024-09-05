@@ -25,6 +25,8 @@ NWA12_COBALT_2024_09.o207177135.output.stager.19950101.H.args.lock
 > rm -f state/run/*.lock
 ```
 
+Use `rm` with more care if you have actively running jobs in addition to the job that failed.
+
 ### 4. Run output.retry.
 
 Stay in the same experiment directory. Load the appropriate fre module (e.g., `module load fre/test`) if you haven't already. Then run `output.retry state/run`. This will automatically attempt to submit all output stager jobs that haven't completed.
