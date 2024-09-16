@@ -21,3 +21,19 @@ The `<archive>` directory defined in your `platforms.xml` is only a temporary st
 
 <!--- TODO: be sure to mention that the frequency at which data is recorded is also set in the history file -->
 # Post Processing and Analyzing Model Output
+### Post processing
+Post-processing refers to the process of untarring the files in the history directory, reorganizing them into multiyear chunks, and optionally performing other operations like calculating averages or running scripts you wrote to analyze the data. While this is usually done as part of `frerun`, it may not run if `frerun` does not successfully come to completion. In this scenario, you can run the frepp command on PPAN to run post-processing manually. 
+
+The output from post processing is defined in the `<postProcessing>` section of the xml. This section is split into several "components" defining netcdf files that will be created during the postprocessing process. You have the option of defining the name (i.e `type`) of these components, but the `source` of these components must be the name of a history file component defined in the diag table. `frepp` will use the `source` to find the history files to work with after untarring the files in you `history` folder. 
+
+Within each component, you have the option to pass several other tags, but the most relevant tags will most likely be the `<timeSeries>` and `<timeAverage>` tags. The `<timeSeries>` tag tells `fre` the time chunks of model output it should group together, and the frequency at which data should be available within those chunks. For example, if you set `chunkLength = 5yr` and `freq = monthly`, `fre` will group together 5 years of history data beginning in the year defined by the `start` tag for the component and precede forward in 5 year time steps until it can no longer find 5 year chunks of data to group together. Within the five year chunks of model out will be data from the start of every month during that time period. Thus in order to generate a time series with monthly frequencies, you need to ensure that your diag table records snapshots for this component at at least a monthly frequency. 
+<!--- say something about time averages here -->
+
+By default, the `<timeSeries>` and `<timeAverage>` tags will include all available history varialbes in the final netcdf files. If you would only like to select a few variaibles, you can select them using the `<variables>` tag within either section. 
+
+As with other xml tags, experiments inherit post processing instructions from their parent experiments, so running `frepp` for a child experiment will generate the post processed components described in both the child and parent experiment. 
+
+<!-- work the following link into this section: https://sites.google.com/noaa.gov/oar-gfdl-msd-docs/fre-documentation/fre-documentation/postprocessing -->
+
+### refineDiag and Analysis scripts
+
