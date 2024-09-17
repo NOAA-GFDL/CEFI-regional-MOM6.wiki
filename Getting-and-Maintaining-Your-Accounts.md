@@ -1,1 +1,1 @@
-This page provides information on how to create a NOAA RDHPC account. 
+If you are new to the NOAA RDHPCS Program and need information on obtaining a CAC, NOAA RDHPCS account, and RSA tokens, please refer to the NOAA RDHPCS [Applying for a user account](https://docs.rdhpcs.noaa.gov/accounts/accounts_and_projects.html) page for details.
