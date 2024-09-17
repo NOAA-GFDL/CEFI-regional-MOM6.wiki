@@ -39,6 +39,6 @@ The most critical requirement for CEFI’s success is bringing together interdis
 * **CEFI Model Components**
   * MOM6 and SIS2
   * COBALT
-* **Frequently Asked Questions**
+* **[Frequently Asked Questions](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)**
 
 **Additional Resource Links**
