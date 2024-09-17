@@ -1,0 +1,1 @@
+This page provides an introduction to running the CEFI-regional-MOM6 configuration using the GFDL FRE workflow on Gaea.
