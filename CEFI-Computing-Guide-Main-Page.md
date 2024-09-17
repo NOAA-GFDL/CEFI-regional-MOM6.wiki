@@ -42,3 +42,4 @@ The most critical requirement for CEFI’s success is bringing together interdis
 * **[Frequently Asked Questions](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)**
 
 **Additional Resource Links**
+ - [RDHPCS’s Documentation](https://docs.rdhpcs.noaa.gov/index.html)
