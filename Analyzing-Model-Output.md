@@ -34,3 +34,6 @@ As with other xml tags, experiments inherit post processing instructions from th
 
 ### refineDiag and Analysis scripts
 
+# Diagnostics
+### Existing scripts and config.yaml
+
