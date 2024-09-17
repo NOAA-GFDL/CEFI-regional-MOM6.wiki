@@ -35,7 +35,7 @@ The most critical requirement for CEFI’s success is bringing together interdis
 * **[Moving Data](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Moving-Data)**
 * **Configuring and Running Model Simulations**
 * **Data Storage and Archive**
-* **CEFI Code Management**
+* **[CEFI Code Management](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Code-Management)**
 * **CEFI Model Components**
   * MOM6 and SIS2
   * COBALT
