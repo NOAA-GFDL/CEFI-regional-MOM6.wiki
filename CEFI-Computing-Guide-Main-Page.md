@@ -30,7 +30,7 @@ The most critical requirement for CEFI’s success is bringing together interdis
 
 **Topics** (under construction)
 * **[Getting and Maintaining Your Accounts](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Getting-and-Maintaining-Your-Accounts)**
-* **Remote Access**
+* **[Remote Access](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Remote-Access)**
 * **[Analyzing Model Output](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output)**
 * **Moving Data**
 * **Configuring and Running Model Simulations**
