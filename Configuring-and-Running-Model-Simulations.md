@@ -56,7 +56,7 @@ The following diagram shows the relationship between frerun-created and frepp-cr
 ![image](https://github.com/user-attachments/assets/cd62c773-e6a2-4559-b9c4-76308caccaa7)
 
 
-The CEFI-regional-MOM6 repository includes recommended NWA12 configurations and example XML files. Below, we provide an overview of how to use the FRE workflow to conduct a 30-year retrospective run of the NWA12 model on Gaea C6.
+The CEFI-regional-MOM6 repository includes recommended NWA12 configurations and example XML files. Below, we provide an overview of how to use the FRE workflow to conduct a 27-year retrospective run of the NWA12 model on Gaea C6.
 
 1. Compiling an Experiment on C6
 The frelist tool can be used to list the names of experiments in your XML file:
@@ -88,4 +88,36 @@ If you prefer, you can simply run this script in your interactive session.
 To compile in batch mode, copy the submission command and run it. A job number will appear. The experiment is now in the process of compiling. If Slurm is the job scheduler you are using, then to check the status of this batch job you may do:
 ```
 squeue -u $USER
+```
+
+2. Running an Experiment
+After your compilation has finished successfully, the next step is to submit the run scripts using frerun. Two types of runs are available for most experiments, depending on the xml tags within the experiment's <runtime> tag: regression runs and production runs. Regression runs are short runs typically executed for testing purposes. Production runs are full-length model runs that have the ability to continue over multiple batch jobs.
+
+Execute the following for a regression run. The string "test" indicates that a model run will be created for each of the <run> tags inside the <regression> tag with the attribute name="test".
+```
+frerun -r test -p ncrc6.intel23 -x CEFI_NWA12_cobalt.xml -t prod CEFI_NWA12_COBALT_V1
+```
+
+Execute the following for a production run:
+```
+frerun -p ncrc6.intel23 -x CEFI_NWA12_cobalt.xml -t prod CEFI_NWA12_COBALT_V1
+```
+
+As with fremake, a submit command will appear at the end of the frerun command's output.
+```
+TO SUBMIT => sbatch /home/$USER/.../experiment_name/.../scripts/run/experiment_name
+```
+
+As with fremake, you can run interactively by running the script directly on the machine or partition for running jobs. You would need to initiate an interactive session on the compute partition with access to enough processors to run the job. Otherwise, to run in batch mode, copy the job submission command and execute it. After that, a job number will appear. The experiment is now in the process of running. To check the status of this job you can use `squeue`.
+
+The model output will be transferred to the GFDL archive and can be used for further post-processing and analysis. Output directories are placed in the $archive/$user directory like the following:
+```
+/archive/$user/fre/$FRE_STEM/experiment_name/platform-target
+|-- ascii - directory containing text output files
+
+|-- history - directory containing output as specified by the diagnostics table
+
+|-- restart - directory containing datasets which can be used as initial conditions for future runs
+
+|-- pp - directory containing post-processed history output
 ```
