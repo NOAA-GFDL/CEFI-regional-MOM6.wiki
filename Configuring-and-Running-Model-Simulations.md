@@ -26,3 +26,66 @@ If the build completes successfully, you should be able to find the executable h
 > sbatch run.sub
 ```
 For details on configuring the model and running the NWA12 example case on various platforms, please refer to this [page](https://cefi-regional-mom6.readthedocs.io/en/feature-doc/RunNWA12.html).
+
+### Conduct a retrospective run using the FRE workflow on Gaea C6
+At GFDL, we utilize the FMS Runtime Environment (FRE) as a comprehensive toolset for managing experiments throughout their lifecycle. This includes tasks such as acquiring source code, compiling code, launching model runs, and post-processing outputs. 
+
+FRE consists of the following elements:
+
+Experiment Suite XML File: containing information about how to acquire and compile the model sources, how to run the compiled model, and how to post-process its output data. Users need to create this file to describe their models (many examples have been provided).
+
+Templates: for compiling and running models (FRE-generated scripts do not require modification).
+
+Conventions: such as directory structure and naming.
+
+Command Line Utilities: that read the experiment suite description file and perform a specific set of functions:
+
+`fremake` - checks out the model's code, creates/submits compiled scripts
+
+`frerun` - creates and submits runscripts
+
+`frepp` - creates and submits post-processing scripts
+
+`frecheck` - compare regression test runs
+
+`frelist` - lists existing experiments and details in your XML file
+
+`freppcheck` - reports missing post-processing files
+
+The following diagram shows the relationship between frerun-created and frepp-created scripts:
+![image](https://github.com/user-attachments/assets/cd62c773-e6a2-4559-b9c4-76308caccaa7)
+
+
+The CEFI-regional-MOM6 repository includes recommended NWA12 configurations and example XML files. Below, we provide an overview of how to use the FRE workflow to conduct a 30-year retrospective run of the NWA12 model on Gaea C6.
+
+1. Compiling an Experiment on C6
+The frelist tool can be used to list the names of experiments in your XML file:
+```
+> module use -a /ncrc/home2/fms/local/modulefiles
+> module load fre/bronx-22
+> cd CEFI-regional-MOM6/xmls/NWA12
+> frelist -p ncrc6.intel23 -x CEFI_NWA12_cobalt.xml
+MOM6_SIS2_GENERIC_4P_compile_symm
+CEFI_NWA12_COBALT_V1 INHERITS FROM MOM6_SIS2_GENERIC_4P_compile_symm
+```
+As shown, there are two experiments listed: the first one is for model compilation.
+
+To checkout and compile an experiment, use fremake:
+```
+fremake -x CEFI_NWA12_cobalt.xml -p ncrc6.intel23 -t prod MOM6_SIS2_GENERIC_4P_compile_symm
+```
+where `-p` specifies the platform and compiler version, and `-t` denotes the target option (default is `prod`). Available options include `debug`, `repro`, `prod`, `hdf5`, and `openmp`.
+
+`fremake` creates a checkout script in the $(src) directory and executes it interactively. The compilation script is then created in the $(exec) directory, and the executable created will be in that directory as well.
+
+At the end of the generated output will be a command to submit the script to the batch scheduler. It will resemble:
+```
+TO SUBMIT => sbatch /home/$USER/.../experiment_name/.../exec/compile_experiment_name.csh
+```
+
+If you prefer, you can simply run this script in your interactive session.
+
+To compile in batch mode, copy the submission command and run it. A job number will appear. The experiment is now in the process of compiling. If Slurm is the job scheduler you are using, then to check the status of this batch job you may do:
+```
+squeue -u $USER
+```
