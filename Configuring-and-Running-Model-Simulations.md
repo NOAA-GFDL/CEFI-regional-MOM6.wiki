@@ -121,3 +121,5 @@ The model output will be transferred to the GFDL archive and can be used for fur
 
 |-- pp - directory containing post-processed history output
 ```
+
+For more detailed information on the FRE workflow, users can refer to the FRE [tutorial page](https://sites.google.com/noaa.gov/oar-gfdl-msd-docs/fre-documentation/fre-documentation/fre-tools), which provides valuable insights.
