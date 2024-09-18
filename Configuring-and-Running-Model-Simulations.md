@@ -110,16 +110,4 @@ TO SUBMIT => sbatch /home/$USER/.../experiment_name/.../scripts/run/experiment_n
 
 As with fremake, you can run interactively by running the script directly on the machine or partition for running jobs. You would need to initiate an interactive session on the compute partition with access to enough processors to run the job. Otherwise, to run in batch mode, copy the job submission command and execute it. After that, a job number will appear. The experiment is now in the process of running. To check the status of this job you can use `squeue`.
 
-The model output will be transferred to the GFDL archive and can be used for further post-processing and analysis. Output directories are placed in the $archive/$user directory like the following:
-```
-/archive/$user/fre/$FRE_STEM/experiment_name/platform-target
-|-- ascii - directory containing text output files
-
-|-- history - directory containing output as specified by the diagnostics table
-
-|-- restart - directory containing datasets which can be used as initial conditions for future runs
-
-|-- pp - directory containing post-processed history output
-```
-
 For more detailed information on the FRE workflow, users can refer to the FRE [tutorial page](https://sites.google.com/noaa.gov/oar-gfdl-msd-docs/fre-documentation/fre-documentation/fre-tools), which provides valuable insights.
