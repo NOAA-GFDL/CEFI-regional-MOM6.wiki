@@ -33,6 +33,7 @@ As with other xml tags, experiments inherit post processing instructions from th
 <!-- work the following link into this section: https://sites.google.com/noaa.gov/oar-gfdl-msd-docs/fre-documentation/fre-documentation/postprocessing -->
 
 ### refineDiag and Analysis scripts
+In addition to producing time series and time averages, `fre` also gives you the option to run scripts on the model output either before or after postprocessing takes place. Scripts that run before postprocessing are known as refineDiag scripts, while scripts that run afterwards are known as analysis scripts. To run either type of script, you must add either the `<analysis></analysis>` or `<refineDiag></refineDiag>` tags to the time series or time average you want the script to run on within the xml.
 
 # Diagnostics
 ### Existing scripts and config.yaml
