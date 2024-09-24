@@ -27,6 +27,26 @@ If the build completes successfully, you should be able to find the executable h
 ```
 For details on configuring the model and running the NWA12 example case on various platforms, please refer to this [page](https://cefi-regional-mom6.readthedocs.io/en/feature-doc/RunNWA12.html).
 
+Keep in mind C5/C6 currently doesn't support cross-site job submission. If you are on C5 and try to submit a C6 job, You'll need to switch to the C6 login node first:
+```
+ssh gaea66
+```
+After that, you can submit your SLURM job on C6 using the following example script:
+```
+#!/bin/bash
+#SBATCH --nodes=5
+#SBATCH --time=60
+#SBATCH --job-name="NWA12.COBALT"
+#SBATCH --output=NWA12.COBALT_o.%j
+#SBATCH --error=NWA12.COBALT_e.%j
+#SBATCH --qos=debug
+#SBATCH --partition=batch
+#SBATCH --clusters=c6
+#SBATCH --account=ira-cefi
+
+# Your command below
+```
+
 ### Conduct a retrospective run using the FRE workflow on Gaea C6
 At GFDL, we utilize the FMS Runtime Environment (FRE) as a comprehensive toolset for managing experiments throughout their lifecycle. This includes tasks such as acquiring source code, compiling code, launching model runs, and post-processing outputs. 
 
