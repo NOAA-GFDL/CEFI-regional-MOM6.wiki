@@ -15,3 +15,5 @@ module load miniforge
 conda activate medpy311
 ```
 If you would like to test the role account and the medpy311 python environment, feel free to follow there instructions in the [diagnostics section](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output#diagnostics) of the Analyzing Model page to run MED maintained diagnostics using the role account. 
+
+When you are done using the role account, type `exit` to return to your regular user account.
