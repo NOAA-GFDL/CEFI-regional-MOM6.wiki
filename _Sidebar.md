@@ -4,7 +4,7 @@
 * ### [Configuring and Running Model Simulations](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Configuring-and-Running-Model-Simulations)
 * ### [Data Storage and Archive](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Data-Storage-and-Archive)
 * ### [Analyzing Model Output](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output)
-  * [ MED group role account on PPAN](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Accessing-Med-Group-role-account-on-PPAN)
+  * [ MED group role account on PPAN and shared software](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Software-maintained-by-MED-Group-role-account-on-PPAN)
 * ### [CEFI Code Management](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Code-Management)
 * ### Troubleshooting
   * [Recovery from output stager failures](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)
