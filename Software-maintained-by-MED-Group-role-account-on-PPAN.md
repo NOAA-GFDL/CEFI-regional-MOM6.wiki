@@ -18,12 +18,12 @@ sudo su -l role.medgrp
 
 If you successfully switch over to the MED group user, your directory should change to `/home/role.medgrp/`. A few things to note about the MED group role account: 
 1. The default shell is cshell
-2. You now have full access to MED group maintained python environments. In particular, the python environment `medpy311` should have most of the packages you need to run diagnostic and analysis scripts, as well as download datasets( you can view the packages contained within this environment [here](https://github.com/uwagura/ocean-python/blob/dev/med/med_py311.yml)). You can activate this environment by running the following commands
+2. You now have full access to MED group maintained python environments. In particular, the python environment `medpy311` should have most of the packages you need to run diagnostic and analysis scripts, as well as download datasets( you can view the packages contained within this environment [here](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/MEDpy/blob/main/med_py311.yml)). You can activate this environment by running the following commands
 ```
 module load miniforge
 conda activate medpy311
 ```
-3. Please do not use commands like `conda create` or `conda install` as the role account because they will affect everyone using the shared Python environment. Instead, change requests can be made through the [GitHub repository for the medpy environment](https://github.com/uwagura/ocean-python).
+3. Please do not use commands like `conda create` or `conda install` as the role account because they will affect everyone using the shared Python environment. Instead, change requests can be made through the [GitHub repository for the medpy environment](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/MEDpy/issues).
 
 If you would like to test the role account and the medpy311 python environment, feel free to follow there instructions in the [diagnostics section](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output#diagnostics) of the Analyzing Model page to run MED maintained diagnostics using your own account or the role account. 
 
