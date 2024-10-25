@@ -9,3 +9,4 @@
 * ### [CEFI Code Management](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Code-Management)
 * ### Troubleshooting
   * [Recovery from output stager failures](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)
+  * [Re-run a specific year in an existing FRE run](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Rerun-a-specific-year-in-FRE-workflow)
