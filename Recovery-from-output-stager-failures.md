@@ -3,11 +3,19 @@
 On a Gaea login node, run `squeue -u $USER -o "%.18i %.2t %.9P  %.50j"`. The output will look something like
 ```
              JOBID ST PARTITION                                                NAME
-         207177146  R     batch                                NWA25_cobalt_2024_08
-          67197158  R   rdtn_c5  NWA12_COBALT_2024_09_nudgets-90d.o207177138.output
-          67197331  R   rdtn_c5  NWA12_COBALT_2024_08_repeating_1992_1993.o20717713
+         207218841  R     batch                       OM4_0125_COBALTv3_jra55_const
+          67717255  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218635.output.st
+          67719815  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218744.output.st
+          67718118  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218685.output.st
+          67719886  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218744.output.st
+          67718911  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218720.output.st
+          67718958  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218720.output.st
+          67720673  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218778.output.st
+          67720747  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218778.output.st
+          67721568  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218797.output.st
+          67721669  R dtn_f5_f6  OM4_0125_COBALTv3_jra55_const.o207218797.output.st
 ```
-All output stager jobs will be on the partition `ldtn_c5` or `rdtn_c5`. In this case I have two output jobs running. Neither are for the experiment that I am trying to restart, which is named `NWA12_COBALT_2024_09`.  
+All output stager jobs will be on the partition `dtn_f5_f6`. In this case I have ten output jobs running. Neither are for the experiment that I am trying to restart, which is named `OM4_0125_COBALTv3_jra55_const`.  
 
 ### 2. cd to the fre experiment directory.
 
