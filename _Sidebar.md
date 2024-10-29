@@ -3,6 +3,8 @@
 * ### [Remote Access](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Remote-Access)
 * ### [Configuring and Running Model Simulations](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Configuring-and-Running-Model-Simulations)
   * [Conduct Retrospective Run with FRE Workflow on Gaea C6](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Configuring-and-Running-Model-Simulations#conduct-a-retrospective-run-using-the-fre-workflow-on-gaea-c6)
+  * The Anatomy of a Regional MOM6 xml
+  * Specifying Model Diagnostics
 * ### [Data Storage and Archive](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Data-Storage-and-Archive)
 * ### [Analyzing Model Output](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output)
   * [ MED group role account on PPAN and shared software](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Software-maintained-by-MED-Group-role-account-on-PPAN)
