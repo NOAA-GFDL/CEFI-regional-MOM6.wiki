@@ -1,4 +1,5 @@
-**CEFI Computing Guide**
+# **CEFI Computing Guide**
+
 **These pages are under construction. Comments on the content and/or contributions are welcome.** 
 
 NOAA’s [Climate, Ecosystems and Fisheries Initiative (CEFI)](https://www.fisheries.noaa.gov/topic/climate-change/climate,-ecosystems,-and-fisheries) is charged with developing an end-to-end ocean prediction and decision support system to support NOAA’s marine resource and ecosystem mandates.  To meet this challenge, CEFI is leveraging transformational investments in high performance computing (HPC), high capacity data storage, robust climate-scale modeling workflows and analysis environments, and an open development approach.  These pages provide a roadmap for those within CEFI’s ocean modeling community looking to harness these resources and work productively and responsibly within the NOAA/CEFI community to produce a sustainable state-of-the-art modeling system for NOAA’s coastal ocean and marine resource mandates.
