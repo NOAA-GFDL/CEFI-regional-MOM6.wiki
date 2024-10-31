@@ -1,1 +1,0 @@
-Welcome to CEFI-regional-MOM6 onboarding tutorial!
