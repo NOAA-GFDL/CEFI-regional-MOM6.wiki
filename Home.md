@@ -39,7 +39,7 @@ The most critical requirement for CEFI’s success is bringing together interdis
 * **Data Storage and Archive**
 * **[CEFI Code Management](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Code-Management)**
 * **CEFI Model Components**
-  * MOM6 and SIS2
+  * [MOM6](https://mom6.readthedocs.io/en/main/index.html) and SIS2
   * COBALT
 * **[Frequently Asked Questions](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)**
 
