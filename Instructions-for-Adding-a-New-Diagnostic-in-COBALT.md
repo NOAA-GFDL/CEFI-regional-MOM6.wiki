@@ -45,3 +45,18 @@ allocate(cobalt%jfe_ads_100(isd:ied,jsd:jed))            ; cobalt%jfe_ads_100 = 
 # find line 7821 and add the following
 deallocate(cobalt%jfe_ads_100)
 ```
+
+## 3. Send COBALT diagnostic back to MOM6 diag mediator
+The final step is to send COBALT diagnostic back to MOM6 diag mediator. This can be done by modifying `cobalt_send_diag.F90`
+```
+# find line 1050 and add the following
+        used = g_send_data(cobalt%id_jfe_ads_100, cobalt%jfe_ads_100,         &
+        model_time, rmask = grid_tmask(:,:,1),&
+        is_in=isc, js_in=jsc, ie_in=iec, je_in=jec)
+```
+
+Once you have completed the steps above and rebuilt your code, be sure to add your new diagnostic to the diag_table to ensure it is output during model runtime.
+```
+# Example of how to add jfe_ads_100 to the diag_table
+ "generic_cobalt","jfe_ads_100",            "jfe_ads_100",               "ocean_cobalt_fluxes_int","all","mean","none",2
+```
