@@ -78,4 +78,9 @@ frerun -x CEFI_NWA12_cobalt.xml -p ncrc6.intel23 -t prod CEFI_NWA12_COBALT_V1 --
 If you are running on c5, be sure to change the platform to `ncrc5.intel23`
 
 ## Postprocessing Model Output
+(WIP)
+
 # NWA Retrospective Run Outside of `Fre`
+If you don't have access to `Fre` on your system, MED division also provides a Dockerfile that let's you create a container and compile the model on any system that has either `docker` or `podman`. (WIP: File not yet available).
+
+
