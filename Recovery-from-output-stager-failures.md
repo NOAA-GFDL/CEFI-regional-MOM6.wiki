@@ -52,3 +52,19 @@ module load gcp
 gcp --batch 19940101.nc.tar gfdl:/archive/Andrew.C.Ross/fre/NWA/2024_09/NWA12_COBALT_2024_09/gfdl.ncrc6-intel23-prod/history/
 ```
 Note that including `--batch` will submit it as a job to a data transfer node. If there is a complete failure with the data transfer nodes, this option probably won't work either.
+
+### 7. If Needed, Manually Run FREPP to Generate PP Files on PPAN
+
+After manually transferring the history files from `Gaea` to `PPAN`, you may also need to re-run the `FREPP` step to generate the post-processed files.
+First, locate your backup XML file, which should have been automatically copied from `Gaea` to `PPAN` and is typically located in the `ncrc` folder:
+```
+cd ~/ncrc/THE_PATH_NAME_OF_YOUR_FRE_XML_ON_GAEA/  
+```
+
+You should find your FRE XML file there. Then, use the following command to run FREPP manually:
+```
+module load fre/bronx-22 # (or fre/bronx-21)
+frepp -t YEAR -s -d /archive/$USER/FRE_STEM/EXP_NAME/YOUR_PLATFORM/history -x YOUR_FRE_XML.xml -p PLATFORM -T YOUR_TARGET YOUR_EXP_NAME  
+```
+
+The above command should automatically submit the `PP` jobs.
