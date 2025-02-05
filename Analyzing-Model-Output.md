@@ -41,3 +41,23 @@ To help run anlayses, fre can optionally set the value of several variables in y
 MED maintains a collection of scripts for producing diagnostic plots from model output. They are all available in the [diagnostics folder](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/tree/main/diagnostics) of this repo, and are organzied into subfolders based on the variables each diagnostic script works with. 
 
 Most of these scripts were written for the NWA domain, but an effort is currently underway to make them applicable to all other CEFI domains of interest. Each subfolder will eventaully contain a `config.yaml` file listing script variables that may vary between domains. For now, only the `physics` folder has a working config file for its scripts. You can run any of the scripts in this folder by first editing this config file to suit your domain of interest then running `python <script> -p <path_to_pp_files_without_the_pp> -c <path_to_config_yaml>`. If you need access to a python environment with the dependencies for these scripts pre-installed, MED maintains an environment in our role account that you can activate with the instructions [here](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Software-maintained-by-MED-Group-role-account-on-PPAN).   
+
+
+### Typical Workflow for Running Code on PPAN
+#### Moving Files from Tape to Disk 
+Assuming that your data was successfully transferred to `/archive` and you successfully completed post processing (i.e you have a `pp` directory), you can then run perform your analysis on the derived netcdf files. Since archive is tape storage, the first step is to write the data onto hard drives on PPAN so that they are easier to access. GFDL provides a tool called `dmget` to do this for you. To check if the file is on disk or tape, first run: 
+```
+dmls -lh /path/to/file/or/directory/containing/file
+``` 
+This will give similar output to running the `ls -l` command, with an additional field either labelled `(DUL)` or `(OFL)`. If this field says `(DUL)` (i.e "dual") for your file of interest, then the file is on both tape and disk, and you can use it as if it were any other file. If `dmls` outputs `(OFL)`, then the file is "offline", i.e on tape, and you will have to recall it to disk before you can use it: 
+```
+dmget /path/to/file/or/directory/containing/file
+```
+Note that this command will not output anything - to check if it was successful, you can just check the output of `dmls -ls` again. For very large requests or if there is a backlog on archive, `dmget` can take some time, but it is usually pretty fast.  
+
+#### Staging Files for Analysis
+As stated above, you should not run scripts on `archive`, even if the scripts run on files that have been recalled to disk. GFDL recommends moving `archive` files to some staging area before running any scripts, and the most common choice is `vftmp`. GFDL also provides an internal tool for copying files across systems called `gcp`. `gcp` uses the same `src dst` syntax as the linux tool `scp`: 
+```
+module load gcp # makes the gcp tool available, only need to run this once per session
+gcp /path/to/src/ /path/to/dest
+```
