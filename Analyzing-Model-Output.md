@@ -3,12 +3,12 @@ This page gives an introduction to the COBALT-MOM6 model outputs and provides gu
 # Model Output and PPAN.
 
 ### PPAN
-Post-processing and Analysis, or PPAN for short, is GFDL's onsite High Performance Computing (HPC) cluster for analyzing model output data. This is the site where you will most likely run analysis scripts and generate plots using model data. PPAN is comprised of several file systems, but ones most relevant to analyzing model output are: 
+Post-processing and Analysis, or PPAN for short, is GFDL's onsite High Performance Computing (HPC) cluster for analyzing model output data. This is the site where you will most likely run analysis scripts and generate plots using model data. PPAN is comprised of several large directories, but ones most relevant to analyzing model output are: 
 
 * `/home` - Your home directory, where you will first land when you access PPAN. Backed up, but by default only has a 10 GB storage quota, so be wary of storing large files here, like conda environments. 
-* `/work` - A larger, non-backed up scratch space that is likely your best option for writing and running scripts.
+* `/work` - A larger, non-backed up scratch space that is likely your best option for writing, storing, and running scripts.
 * `/archive` - A tape storage system meant to act as a permanent home for large files. Since archive is long term tape storage, **do _not_ run analysis scripts on archive, and make sure to [stage](https://wiki.gfdl.noaa.gov/index.php/File_Systems#Best_practices_for_effective_use_of_our_filesystems_include:) any necessary data off of archive before using it**. 
-* `/vftmp` - "Very Fast" tmp directory. This is a swept scratch space ideal fast reads and writes. Every node on PPAN has it's own vftmp direcotry, ranging in storage from 8 TN to about 37 TB. You can easily access a directory on vftmp using the `$TMPDIR` variable. This makes vftmp ideal for working with batch jobs as well
+* `/vftmp` - "Very Fast" tmp directory. This is a swept scratch space ideal for fast reads and writes. Every node on PPAN has it's own vftmp direcotry, ranging in storage from 8 TB to about 37 TB. You can easily access a directory on vftmp using the `$TMPDIR` variable. This makes vftmp ideal for working with batch jobs as well
 
 More information about all of these file systems and PPAN can be found in the [Data Storage and Archive](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Data-Storage-and-Archive) section of the wiki
 
