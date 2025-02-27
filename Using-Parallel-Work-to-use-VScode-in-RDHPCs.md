@@ -1,14 +1,14 @@
 # Quick Steps Summary
-1. Login to [parallel work](https://noaa.parallel.works)
-2. Go to "Clusters" tab on the left column
+1. Login to [**parallel work**](https://noaa.parallel.works)
+2. Go to "**Clusters**" tab on the left column
 3. Choose the cluster one want to open VScode on
 4. Click the power button to connect (may ask for master credential from time to time)
-5. Go to "Workflows" tab on the left column and press tab
-6. Press "openvscodelatest" option
-7. Press the "run workflow" tab at the top of the page (middle tab)
+5. Go to "**Workflows**" tab on the left column and press tab
+6. Press "**openvscodelatest**" option
+7. Press the "**run workflow**" tab at the top of the page (middle tab)
 8. Choose the cluster you just connected under host
-9. Press "execute" button on the top right corner of the page
-10. The system should jump automatically to "Sessions" tab on the left and open up the VScode interface right in the browser
+9. Press "**execute**" button on the top right corner of the page
+10. The system should jump automatically to "**Sessions**" tab on the left and open up the VScode interface right in the browser
 11. One can open a new tab for only the VScode interface
 
 
