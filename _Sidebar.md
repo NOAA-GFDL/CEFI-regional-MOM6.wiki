@@ -10,6 +10,7 @@
 * ### [Data Storage and Archive](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Data-Storage-and-Archive)
 * ### [Analyzing Model Output](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Analyzing-Model-Output)
   * [ MED group role account on PPAN and shared software](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Software-maintained-by-MED-Group-role-account-on-PPAN)
+  * [Connecting to PPAN and Running Jupyter Notebooks in VS Code](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Connecting-to-PPAN-and-Running-Jupyter-Notebooks-in-VS-Code)
   * [Using Jupyter Hubs or Notebooks on PPAN if user does not have access to GFDL public5 or public6](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Using-Jupyter-Hubs-or-Notebooks-on-PPAN-if-user-does-not-have-access-to-GFDL-public5-or-6)
 * ### [CEFI Code Management](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/CEFI-Code-Management)
 * ### Troubleshooting
