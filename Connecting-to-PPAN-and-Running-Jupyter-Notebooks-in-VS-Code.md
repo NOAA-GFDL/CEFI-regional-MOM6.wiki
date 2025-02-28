@@ -24,7 +24,7 @@ ssh-keygen
 
 4. If you used the default location specified above, you should see a file in your `~/.ssh` directory named something along the lines of `~/.ssh/id_rsa.pub` or `~/.ssh/id_ed25519.pub`. Type the following command to view this `.pub` file:
 ```
-cat ~/.ssh/id_rsa.pub # or cat ~/.ssh/id_ed25519.pub, depending the file type that showed up in the default loca. tion from earlier
+cat ~/.ssh/id_rsa.pub # or cat ~/.ssh/id_ed25519.pub, depending the file type that showed up in the default location from earlier
 ``` 
 
 **Make sure you view the .pub file, and not the default file printed earlier**. Of course, if you choose to store your keys in different location or name than the default, `cat` that `.pub` file instead.
@@ -65,7 +65,8 @@ Where `XXXXX` and `YYYY` refer to the local and remote ports from earlier, and `
 
 ## Connecting to VS Code with the Remote SSH Extension
 
-1. Open up VS Code, and install the Remote SSH Extension. If it installs correctly, you should see a new tab on the left side of of your window labelled Remote Explorer:
+1. Open up a connection to analysis from a terminal, and leave it running in the background
+2. Open up VS Code, and install the Remote SSH Extension. If it installs correctly, you should see a new tab on the left side of of your window labelled Remote Explorer:
 
 ![VS_Code_Remote_Explorer](https://github.com/user-attachments/assets/6a2053ac-b0bd-484c-bc3c-0e3530a8d6e3)
 
