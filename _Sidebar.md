@@ -24,3 +24,4 @@
 * ### Troubleshooting
   * [Recovery from output stager failures](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Recovery-from-output-stager-failures)
   * [Re-run a specific year in an existing FRE run](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Rerun-a-specific-year-in-FRE-workflow)
+  * [Initialize tracer fields not present in the IC or RESTART](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Initialize-tracer-fields-not-present-in-the-IC-or-RESTART)
