@@ -131,3 +131,34 @@ TO SUBMIT => sbatch /home/$USER/.../experiment_name/.../scripts/run/experiment_n
 As with fremake, you can run interactively by running the script directly on the machine or partition for running jobs. You would need to initiate an interactive session on the compute partition with access to enough processors to run the job. Otherwise, to run in batch mode, copy the job submission command and execute it. After that, a job number will appear. The experiment is now in the process of running. To check the status of this job you can use `squeue`.
 
 For more detailed information on the FRE workflow, users can refer to the FRE [tutorial page](https://sites.google.com/noaa.gov/oar-gfdl-msd-docs/fre-documentation/fre-documentation/fre-tools), which provides valuable insights.
+
+
+### Switching to intel25 compiler on C5 and C6
+
+These instructions are for users running with an xml.
+
+In the xml with your compile instructions, add the `ncrc6.intel25` platforms for Gaea and P/PAN to your xml where the other platforms are listed. Use `ncrc5.intel25` if you are using C5.
+```
+<xi:include href="../xml_include/xml_building_blocks/platforms.xml" xpointer="xpointer(//freInclude/platform[@name='ncrc6.intel25'])"/>
+<xi:include href="../xml_include/xml_building_blocks/platforms.xml" xpointer="xpointer(//freInclude/platform[@name='gfdl.ncrc6-intel25'])"/>
+```
+
+Next, add the information for these platforms to your `platforms.xml` file. 
+You can copy the `ncrc5.intel23` or `ncrc6.intel23` block and make the changes to the platform name and compiler. These should be:
+```   
+  <platform name="ncrc6.intel25">
+    <freVersion>$(FRE_VERSION)</freVersion>
+    <compiler type="intel-oneapi" version="2025.2"/>
+```
+
+Finally, you will also need to add the P\PAN or gfdl platform to the platforms.xml:
+```
+  <platform name="gfdl.ncrc6-intel25">
+    <xi:include xpointer="xpointer(//freInclude/platform[@name='gfdl.default']/node())" />
+  </platform>
+```
+
+Then, follow the steps above switching `ncrc6.intel23` to `ncrc6.intel25`, for example:
+```
+fremake -x CEFI_NWA12_cobalt.xml -p ncrc6.intel23 -t prod MOM6_SIS2_GENERIC_4P_compile_symm
+```
