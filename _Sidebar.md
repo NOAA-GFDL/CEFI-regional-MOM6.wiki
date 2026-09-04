@@ -9,6 +9,7 @@
     * [A tutorial for adding new diagnostics in COBALT](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Instructions-for-Adding-a-New-Diagnostic-in-COBALT)
   * [Conducting a Retrospective Run with Containers](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Conducting-a-Retrospective-Run-with-Containers)
   * [Important MOM6 parameters](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Important-MOM6-parameters)
+  * [Switching to intel25 compiler on C5 and C6](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Configuring-and-Running-Model-Simulations#switching-to-intel25-compiler-on-c5-and-c6)
 
 * ### [Data Storage and Archive](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Data-Storage-and-Archive)
   * [ Sharing Data via Globus](https://github.com/NOAA-GFDL/CEFI-regional-MOM6/wiki/Sharing-Model-Output-Via-Globus)
